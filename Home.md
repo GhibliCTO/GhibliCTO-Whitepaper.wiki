@@ -1,6 +1,7 @@
 Welcome to the GhibliCTO-Whitepaper wiki!
 
-Draft
+## Draft
+
 – Token Story – origin, purpose, why GHIBLI exists
 – Fund Usage – how raised funds will be used (content, creators, community, dev)
 – Roadmap – clear 1, 3, 6-month milestones
